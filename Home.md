@@ -1,17 +1,23 @@
 # desktop-desktop.starter
-Our current tasks are https://github.com/users/robertmakrytski/projects/1<br>
-Status: not ready<br>
-We want to create java desktop desktop.starter.starter which can help to run java app faster and better. Do updating more easy with low traffic (save data of your app and download only what you need once). 
+Наши текущие задачи: https://github.com/users/gdevby/projects/1<br>
+Статус: не готов<br>
+Мы хотим создать java дэсктоп стартэр, который поможет запускать java-приложение быстрее и лучше. Сделать обновление более простым с низким расходом трафика (сохранять данные своего приложения и загрузить только то, что вам нужно).<br>
+Данное решение создается на нашем 6-летнем опыте по этому направлению.
 <br><br>
-<b>It works for: Linux, MacOS, Windows.</b>
+<b>Работает для: Linux, MacOS, Windows.</b>
 <br><br>
-This project has next aims:
+Этот проект преследует следующие цели:
 <ol>
-    <li>Collection environment and check environment status </li>
-    <li>Download files (pictures,.jar, .zip, dependencies) </li>
-    <li>Check java </li>
-    <li>Validate all </li>
-    <li>Run your app </li>
-    <li>If you have any issue, we can have the decision</li>
+  <li><strike>Cконфигурировать исходники для скачивания с сервера</strike></li>
+  <li>Собрать данные о среде</li>
+  <li>Скачать файлы (картинки, .jar, .zip, зависимости)</li>
+  <li>Проверить java</li>
+  <li>Проверить корректность файлов по хэшу</li>
+  <li>Обновлять ваше приложение </li>
+  <li>Запустите ваше приложение</li>
+  <li>Востановление загрузки файла после разрыва соединения</li>
+  <li>Увеличить конфигурацию дэсктоп приложения с сервера</li>
+  <li>Если у вас возникнут проблемы, мы поможем их решить </li>
 </ol>
+
 
