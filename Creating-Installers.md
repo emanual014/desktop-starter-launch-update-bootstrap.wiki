@@ -91,6 +91,113 @@ $jdk/bin/javapackager -deploy -native pkg -name Example \
 # WINDOWS
 Для создания установщика под систему Windows мы будем использовать программу Nsis, которую можно загрузить по ссылке
 [установить Nsis](https://nsis.sourceforge.io/Download).<br>
-Далее необходимо создать файл конфигурации с расширением .nsis в котором будем описывать всю логику загрузчика
-нужно скачать еще 2 плагина
-Inect
+Дополнительно необходимо скачать 2 плагина [Inect](https://nsis.sourceforge.io/Inetc_plug-in) и [Nsis7z](https://nsis.sourceforge.io/Nsis7z_plug-in)<br>
+Далее необходимо создать файл конфигурации с расширением .nsis в котором и будет описан скрипт.<br>
+Пример скрипта:
+```
+;Поддержка юникода
+Unicode True 
+;Подключение макросов для облегченя работы, подробнее можно узнать найдя эти файлы и проситав описание
+!include x64.nsh 
+!include "MUI2.nsh"
+;Название инсталлятора.
+Name "Bootstrap" 
+; Файл для записи. Это имя будет иметь наш инсталлятор
+Outfile "BootstrapInstaller.exe"
+;Отображения хода установки программы 
+ShowInstDetails show
+;Запуск приложения от имени администратора
+RequestExecutionLevel admin
+;Команда InstallDir определяет директорию для установки программы. Путь записывается в переменную $INSTDIR. Сюда будем устанавливать нашу 
+программу
+InstallDir "$ProgramFiles64\Bootstrap"
+;Иконка установщика
+!define MUI_ICON "icon.ico"
+;Функции из MUI2.nsh которые могут выполнить ряд действий после установки 
+!define MUI_FINISHPAGE_RUN
+!define MUI_FINISHPAGE_RUN_CHECKED
+!define MUI_FINISHPAGE_RUN_FUNCTION runApp
+!define MUI_FINISHPAGE_SHOWREADME ""
+!define MUI_FINISHPAGE_SHOWREADME_CHECKED
+;Набор макросов 
+!insertmacro MUI_PAGE_DIRECTORY
+!insertmacro MUI_PAGE_INSTFILES
+!insertmacro MUI_PAGE_FINISH
+!insertmacro MUI_LANGUAGE English
+!insertmacro MUI_LANGUAGE Russian>
+;Главный логический блок или секция
+Section 
+        ;Установка директории загрузки
+	SetOutPath "$INSTDIR"
+	DetailPrint "install directory is $INSTDIR"
+        ;Вызов метода на удаление старых файлов которые были до этого установлены, при желании можно удалить вызов этого метода.
+	Call removeApp
+        ;Создаем недостающие пути для нашего приложения
+	CreateDirectory $INSTDIR
+        ;Устанавливаем иконку
+	File icon.ico
+;Логический оператор if else для проверки разрядности операционной системы
+${if} ${RunningX64} //
+         ;Используем плагин Inetc для того чтобы загрузить файлы по urn jar файл и jre для запуска jar файла. Так же обрабатываем возникшие ошибки
+	inetc::get /caption "downloading files" /popup "" "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/jre_for_installer/jre-8u281-windows-x64.7z" "$INSTDIR\jre-8u281-windows.7z" "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/server/starter-core-1.912.jar" "$INSTDIR\starter-core.jar" /END
+	Pop $0
+	DetailPrint "downloaded code is $0" 
+	StrCmp $0 "OK" +3
+		MessageBox MB_OK "Coudn't download file , write please us to https://vk.com/cem_game"
+		Return
+${Else}
+	inetc::get /caption "downloading files" /popup "" "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/jre_for_installer/jre-8u281-windows-i586.7z" "$INSTDIR\jre-8u281-windows.7z" "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/starter-core-1.912.jar" "$INSTDIR\starter-core.jar" /END
+	Pop $0
+	DetailPrint "downloaded code is $0" 
+	StrCmp $0 "OK" +3
+		MessageBox MB_OK "Coudn't download file , write please us to https://vk.com/cem_game"
+		Return
+${EndIf}
+        ;отображение распоковки архива
+	DetailPrint "unzip"
+        ;Распаковка архива при помощи плагина Nsis7z
+	Nsis7z::Extract "$INSTDIR\jre-8u281-windows.7z"
+        ;Удаляем загруженный архив т.к он распокаван больше не нужен
+	Delete "$INSTDIR\jre-8u281-windows.7z" 
+        ;Определение пути куда будет установлено приложение
+	SetOutPath "$APPDATA\Gdev"
+        ;Создание ярлыка запуска приложения
+	CreateShortcut "$desktop\Bootstrap.lnk" "$INSTDIR\jre1.8.0_281\bin\java.exe" '-jar "$INSTDIR\starter-core.jar"' "$INSTDIR\icon.ico" 0 
+	SetOutPath $INSTDIR
+	#uninstall
+	;Создание uninstall.exe для удаления приложения
+	WriteUninstaller "$INSTDIR\uninstall.exe"
+	CreateShortcut "$SMPROGRAMS\BootstrapUninstall.lnk" "$INSTDIR\uninstall.exe"
+SectionEnd
+;Секция для удаления файлов программы
+Section "uninstall"
+	Delete "$desktop\Bootstrap.lnk"
+	Delete "$SMPROGRAMS\BootstrapUninstall.lnk"
+	Delete "$INSTDIR\starter-core.jar"
+	Delete "$INSTDIR\autostart.file.flag.txt"	
+	Delete "$INSTDIR\uninstall.exe"	
+	Delete "$INSTDIR\icon.ico"
+	Delete "$INSTDIR"	
+
+	RMDir /r "$APPDATA\Gdev"
+	RMDir /r "$INSTDIR\jre1.8.0_281"
+SectionEnd
+;Функия для запуска приложения после установки
+Function runApp
+  StrCpy $0 '"$INSTDIR\jre1.8.0_281\bin\javaw.exe" -jar "$INSTDIR\starter-core.jar"'
+  SetOutPath "$APPDATA\Gdev"
+  Exec $0
+FunctionEnd
+;Функия которую мы вызываем перед началом установки
+Function removeApp
+	RMDir /r "$INSTDIR\jre1.8.0_281"
+	Delete "$desktop\Bootstrap.lnk"
+	Delete "$SMPROGRAMS\BootstrapUninstall.lnk"
+	Delete "$INSTDIR\starter-core.jar"	
+	Delete "$INSTDIR\uninstall.exe"	
+	Delete "$INSTDIR\icon.ico"	
+	RMDir /r "$APPDATA\Gdev"
+	Delete "$APPDATA\Microsoft\Windows\Start Menu\Programs\Startup\Bootstrap.lnk"
+FunctionEnd
+```
+Теперь файл нужно откомпилировать, чтобы получить программу-инсталлятор. Для этого запускаем NSIS, выбираем пункт меню File -> Load Script и открываем наш файл  с расширением .nsis. Если вы нигде не допустили ошибок, то в том же каталоге, где у вас находится скрипт, появится файл с расширением .exe, имя которого определяется командой OutFile. Можете запустить его и проверить, все ли работает правильно.
