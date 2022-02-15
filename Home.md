@@ -19,8 +19,18 @@
   <li>Если необходимо обновляет ваше приложение на выбор пользователя (появляется окно выбора)</li>
   <li>Запускает ваше приложение</li>
 </ol>
-Проверить работоспособность приложения можно загрузив готовые устоновщики для
-1)**Windows** https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe <br>
-Linux,
- MacOS
 
+Проверить работоспособность приложения можно загрузив готовые устоновщики для:<br>
+1)**Windows** https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe
+<br>
+2)**Linux**<br>
+Для загрузки deb пакета необходимо открыть терминал и выполнить команду 
+```
+wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_installer/installDebPackage.sh -O - | sh
+```
+3)**MacOs**
+Загрузить dmg файл можно при помощи команды
+```
+curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg
+```
+Так возможно загрузить по [ссылке](https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg), но в таком случае придется подписать загруженный файл правами разработчика, либо разрешить загружать приложения из неизвестных источников  
