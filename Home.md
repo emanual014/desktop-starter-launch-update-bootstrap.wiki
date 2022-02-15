@@ -20,7 +20,7 @@
   <li>Запускает ваше приложение</li>
 </ol>
 Проверить работоспособность приложения можно загрузив готовые устоновщики для
-[Windows](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
+1)**Windows** https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe <br>
 Linux,
  MacOS
 
