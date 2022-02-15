@@ -26,7 +26,7 @@ java -jar target/config-generator-1.912.jar -name bootstrap
 Пример того как должна выглядеть структура на сервере можно перейдя по [ссылке](https://github.com/gdevby/starter-app/tree/master/example-compiled-app/server). 
 Так же необходимо добавить в директорию <i>bootstrap</i>  скомпелированый jar файл для запуска приложения из директории <i>starter-core/target/starter-core-1.912.jar</i>
 
-
+Описать то что мы можем запустить с помощью установщика и starter-core
 
 
 
