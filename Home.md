@@ -19,5 +19,8 @@
   <li>Если необходимо обновляет ваше приложение на выбор пользователя (появляется окно выбора)</li>
   <li>Запускает ваше приложение</li>
 </ol>
-
+Проверить работоспособность приложения можно загрузив готовые устоновщики для:<br>
+[Windows](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
+Linux,
+ MacOS
 
