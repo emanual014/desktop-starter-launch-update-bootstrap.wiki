@@ -32,8 +32,5 @@ wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_i
 3)**MacOs**
 Установка выполняется через терминал и из браузера. Для запуска из браузера необходима подпись разработчика. В этом примере мы покажем как запустить через терминал. Откройте терминал и выполните команду
 ```
-curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && ./Bootstrap-1.0.dmg 
+curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
 ```
-
-Теперь необходимо запустить его
-Так возможно загрузить по [ссылке](https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg), но в таком случае придется подписать загруженный файл правами разработчика, либо разрешить загружать приложения из неизвестных источников  
