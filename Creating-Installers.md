@@ -23,8 +23,7 @@ RequestExecutionLevel admin
 Var JAR_FILE
 Var JRE_x64
 Var JRE_x32
-;Команда InstallDir определяет директорию для установки программы. Путь записывается в переменную $INSTDIR. Сюда будем устанавливать нашу 
-программу
+;Команда InstallDir определяет директорию для установки программы. Путь записывается в переменную $INSTDIR. Сюда будем устанавливать нашу программу
 InstallDir "$ProgramFiles64\Bootstrap"
 ;Иконка установщика
 !define MUI_ICON "icon.ico"
@@ -32,14 +31,12 @@ InstallDir "$ProgramFiles64\Bootstrap"
 !define MUI_FINISHPAGE_RUN
 !define MUI_FINISHPAGE_RUN_CHECKED
 !define MUI_FINISHPAGE_RUN_FUNCTION runApp
-!define MUI_FINISHPAGE_SHOWREADME ""
-!define MUI_FINISHPAGE_SHOWREADME_CHECKED
 ;Набор макросов 
 !insertmacro MUI_PAGE_DIRECTORY
 !insertmacro MUI_PAGE_INSTFILES
 !insertmacro MUI_PAGE_FINISH
 !insertmacro MUI_LANGUAGE English
-!insertmacro MUI_LANGUAGE Russian>
+!insertmacro MUI_LANGUAGE Russian
 ;Функция которая будет вызвана перед основным блоком. В этой функции мы присвоим значения выше объявленным переменным и определим директорию для установки по умолчанию
 Function .onInit
  SectionSetSize "" 300000
@@ -68,7 +65,7 @@ Section
         ;Устанавливаем иконку
 	File icon.ico
 ;Логический оператор if else для проверки разрядности операционной системы
-${if} ${RunningX64} //
+${if} ${RunningX64}
 ;Используем плагин Inetc для того чтобы загрузить файлы по urn jar файл и jre для запуска jar файла. Так же обрабатываем возникшие ошибки
 	inetc::get /caption "downloading files" /popup "" "$JRE_x64" "$INSTDIR\jre-8u281-windows.7z" "$JAR_FILE" "$INSTDIR\starter-core.jar" /END
 	Pop $0
