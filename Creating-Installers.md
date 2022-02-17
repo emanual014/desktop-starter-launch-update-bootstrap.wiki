@@ -43,7 +43,7 @@ InstallDir "$ProgramFiles64\Bootstrap"
 ;Функция которая будет вызвана перед основным блоком. В этой функции мы присвоим значения выше объявленным переменным и определим директорию для установки по умолчанию
 Function .onInit
  SectionSetSize "" 300000
-;Указываем расположение jar файла
+;Указываем расположение пускателя
  StrCpy $jar_file "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/server/starter-core-1.912.jar"
 ;Указываем расположение zip архива для 64 разрядной операционной системы
  StrCpy $jre_x64 "https://github.com/gdevby/starter-app/raw/master/example-compiled-app/jre_for_installer/jre-8u281-windows-x64.7z" 
