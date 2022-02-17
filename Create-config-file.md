@@ -17,16 +17,23 @@ cd config-generator
 Данный модуль поддерживает ряд аргументов с помощью которых можно настроить приложения под себя, с полным списком аргументов можно ознакомиться [README.md](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/config-generator/README.md) и [README_RU](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/config-generator/README_RU.md)
 После чего запустим исполняемый jar файл при помощи команды
 ```
-java -jar target/config-generator-1.912.jar -name bootstrap
+java -jar target/config-generator-1.912.jar --url http://localhost:81/
 ``` 
-В данном примере через аргументы мы указали название приложения _bootstrap_. <br>
-После чего в корне проекта _config-generator_появиться директория _jvms_ которая хранит конфиг файлы jre. <br>
-Внутри директории  _target/out_ будет находиться каталог _bootstrap_ с файлами конфигурации приложения.<br>
+В данном примере мы указали что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
+После чего в корне проекта _config-generator_ появиться директория _jvms_ которая хранит конфиги сгенирированной jre. <br>
+Внутри директории  _target/out_ будет находиться каталог _bootstrap_ (или другим именем которое вы укажите) с файлами конфигурации приложения.<br>
 После чего необходимо переместить директории  _jvms_ и директорию _bootstrap_ на сервер для дальнейшей загрузки, так же необходимо создать директорию _jre_default_ поместить туда все jre для загрузки и запуска приложения.<br> 
 Пример того как должна выглядеть структура на сервере можно перейдя по [ссылке](https://github.com/gdevby/starter-app/tree/master/example-compiled-app/server). 
 Так же необходимо добавить в директорию <i>bootstrap</i>  скомпелированый jar файл для запуска приложения из директории <i>starter-core/target/starter-core-1.912.jar</i>
 
-Описать то что мы можем запустить с помощью установщика и starter-core
+Приступить к загрузке и запуску нашего прилодения можно двумя способами:<br>
+1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе **Creating Installers**<br>
+2)Starter-core. Для этого необходимо перейти в директорию starter-core и выполнить команду
+```
+java -jar target/starter-core-1.912.jar -uriAppConfig http://localhost:81/starter-app
+```
+_starter-app имя вашего приложения которое вы указали при генерации конфигов. По умолчанию установлено starter-app_
+<br>
 
 
 
