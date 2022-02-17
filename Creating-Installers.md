@@ -92,7 +92,7 @@ ${EndIf}
 	Delete "$INSTDIR\jre-8u281-windows.7z" 
         ;Определение пути куда будет установлено приложение
 	SetOutPath "$APPDATA\Gdev"
-        ;Создание ярлыка запуска приложения. Установщие поддерживает ряд [аргументов] (https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/starter-core/README_RU.md) которые вы можете изменить под себя 
+        ;Создание ярлыка запуска приложения.
 	CreateShortcut "$desktop\Bootstrap.lnk" "$INSTDIR\jre1.8.0_281\bin\java.exe" '-jar "$INSTDIR\starter-core.jar"' "$INSTDIR\icon.ico" 0 
 	SetOutPath $INSTDIR
 	#uninstall
