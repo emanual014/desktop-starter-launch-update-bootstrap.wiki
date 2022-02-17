@@ -21,7 +21,7 @@
 </ol>
 
 Проверить работоспособность приложения можно загрузив готовые устоновщики для:<br>
-1) [Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
+1)[Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
 
 
 2)**Linux**<br>
