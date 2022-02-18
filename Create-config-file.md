@@ -27,7 +27,7 @@ java -jar target/config-generator-1.912.jar --url http://localhost:81/
 Для загрузки файлов конфигурации на сервер необходимо:
 1) Скопировать директорию _starter-app_ на сервер с _target/out/starter-app_
 2) Переместить директорию _jvms_ внутрь _starter-app_
-3) Внутри директории _starter-app_ создать каталог _jre_default_ в который скопировать все jre по умолчанию они находятся в starter-app/example-compiled-app/jvms, вы можете использовать свои jre с такой же самой структурой
+3) Внутри директории _starter-app_ создать каталог _jre_default_ в который скопировать содержимое starter-app/example-compiled-app/jvms 
 
 Пример того как должна выглядеть структура на сервере можно перейдя по [ссылке](https://github.com/gdevby/starter-app/tree/master/example-compiled-app/server). 
 <br>
