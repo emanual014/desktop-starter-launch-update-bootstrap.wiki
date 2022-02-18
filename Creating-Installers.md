@@ -32,7 +32,7 @@ cd DEBIAN
 ```
 nano control
 ```
-_Пример создердимого показан ниже<br>
+_Пример содержимого показан ниже<br>
 Package: starter<br>
 Version: 1.0<br>
 Section: unknown<br>
