@@ -128,15 +128,15 @@ mkdir starter
   iconutil --convert icns example.iconset 
 ```
 ### Создание
-4)Далее необходимо создать директорию пакета и при помощи javapackager создать установщик:
+4)Далее необходимо создать директорию пакета и при помощи javapackager создать установщик следующими командами:
 ```
 mkdir -p package/macosx
 cp -v *.png *.icns package/macosx
 jdk=$(/usr/libexec/java_home)
-*java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager 
 $jdk/bin/javapackager -deploy -native pkg -name Example \
    -BappVersion=1.0.0 -Bicon=package/macosx/Example.icns \
    -srcdir . -srcfiles jar-file-name.jar -appclass Main-class-in-jar \
    -outdir out -v
 ```
+*java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager 
 5)Если ошибок небыло то в директории deploy/bandle будет создан dmg файл<br>
