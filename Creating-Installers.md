@@ -135,8 +135,8 @@ cp -v *.png *.icns package/macosx
 jdk=$(/usr/libexec/java_home)
 $jdk/bin/javapackager -deploy -native pkg -name Example \
    -BappVersion=1.0.0 -Bicon=package/macosx/Example.icns \
-   -srcdir . -srcfiles jar-file-name.jar -appclass Main-class-in-jar \
+   -srcdir . -srcfiles starter-core-1.912.jar -appclass by.gdev.Main \
    -outdir out -v
 ```
-*java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager 
+*java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager <br>
 5)Если ошибок небыло то в директории deploy/bandle будет создан dmg файл<br>
