@@ -83,7 +83,7 @@ nano share/application/starter.desktop
 Version=1.0
 Name=BootstrapInstaller
 Comment=Run launch
-Exec=java -jar /usr/games/starter/starter-core-1.912.jar
+Exec=java -jar /usr/games/starter/starter-core-1.912.jar (указать url на мэйн конфиг)
 Icon=cem-game.png
 Terminal=false
 Type=Application
