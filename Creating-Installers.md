@@ -7,7 +7,8 @@
 [установить Nsis](https://nsis.sourceforge.io/Download).<br>
 Дополнительно необходимо скачать 2 плагина [Inect](https://nsis.sourceforge.io/Inetc_plug-in) и [Nsis7z](https://nsis.sourceforge.io/Nsis7z_plug-in).<br> 
 После чего нажать правой кнопкой мыши по архиву->Извлечь все..._>Выбрать директорию где установлен NSIS<br>
-Пример готового скрипта с описанием можно загрузить по этой [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/example.7z)
+Загружаем готовый архив который содержит скрипт и иконку [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/example.7z) и разархевируем его
+
 ### Создание
 Теперь файл нужно скомпилировать, чтобы получить программу-инсталлятор. Для этого запускаем NSIS программу, выбираем пункт Compile NSIS Script, пункт меню File -> Load Script и выбираем файл  createExeWindows.nsis в директории exapmle разархивированного архива. После чего в директории example, появится файл с расширением .exe, имя которого определяется командой OutFile. Можете запустить его и проверить, все ли работает правильно.
 # LINUX
