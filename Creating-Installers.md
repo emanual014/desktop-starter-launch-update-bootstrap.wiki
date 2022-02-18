@@ -77,7 +77,7 @@ mkdir share/icon
 ```
 nano share/application/starter.desktop
 ```
-После чего наполнить содержимым
+Пример содержимого показан ниже
 ```
 [Desktop Entry]
 Version=1.0
