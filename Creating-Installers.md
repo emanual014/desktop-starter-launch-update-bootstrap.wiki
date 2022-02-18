@@ -51,9 +51,8 @@ _postrm_ - выполняется сразу после удаления пак�
 Далее необходимо создать скрипт который будет выполняться перед установкой пакета, для того чтобы установить jre необходимую для запуска приложения
 ```
 nano preinst
-
 ``` 
-И наполнить его следующим содержимым
+Пример содержимого показан ниже
 ```
 sudo apt update
 sudo apt install -y openjdk-8-jre
@@ -84,7 +83,7 @@ nano share/application/starter.desktop
 Version=1.0
 Name=BootstrapInstaller
 Comment=Run launch
-Exec=java -jar /usr/games/bootstrap/starter-core-1.912.jar
+Exec=java -jar /usr/games/starter/starter-core-1.912.jar
 Icon=cem-game.png
 Terminal=false
 Type=Application
