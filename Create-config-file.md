@@ -21,18 +21,18 @@ java -jar target/config-generator-1.912.jar --url http://localhost:81/
 ``` 
 В данном примере мы указали что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
 После чего появятся две директории:
-1) _jvms_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
+1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
 2) _target/out/starter-app_ (или другим именем которое вы укажите), содержит файлы конфигурации вашего дэсктоп приложения.<br>
 
 Для загрузки файлов конфигурации на сервер необходимо:
 1) Скопировать директорию _starter-app_ на сервер с _target/out/starter-app_
-2) Переместить директорию _jvms_ внутрь _starter-app_
-3) Внутри директории _starter-app_ создать каталог _jre_default_ в который скопировать содержимое starter-app/example-compiled-app/jvms 
+2) Скопировать директорию _jres_configuration_default_ в _starter-app_
+3) Скопировать директорию _jres_default_ в _starter-app_ c _starter-app/example-compiled-app/jres_default_
 
 Пример того как должна выглядеть структура на сервере можно перейдя по [ссылке](https://github.com/gdevby/starter-app/tree/master/example-compiled-app/server). 
 <br>
 
-Приступить к загрузке и запуску нашего прилодения можно двумя способами:<br>
+Приступить к загрузке и запуску нашего тестового дэсктоп приложения можно двумя способами:<br>
 1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе **Creating Installers**<br>
 2)Starter-core. Для этого необходимо перейти в директорию starter-core и выполнить команду
 ```
