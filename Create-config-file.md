@@ -1,7 +1,7 @@
 В данном разделе будет описаны шаги, которые помогут создать конфиг файлы для запуска вашего приложения<br>
 <br>
 Для начала необходимо загрузить основной и тестовый проект
-```
+```git
 git clone https://github.com/gdevby/desktop-starter-launch-update-bootstrap.git
 git clone https://github.com/gdevby/starter-app.git
 ```
