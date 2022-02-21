@@ -41,7 +41,7 @@ java -jar target/starter-core-1.912.jar -uriAppConfig http://localhost:81/starte
 _starter-app имя вашего приложения которое вы указали при генерации конфигов. По умолчанию установлено starter-app_
 <br>
 
-
+Аргумент -uriAppConfig лучше не использовать в основном приложении, только для тестов. Для основного приложния необходимо изменить в модуле starter-core значение в классе by.gdev.model.StarterAppConfig#DEFAULT_CONFIG на ваш URI и скомпилировать этот модуль.
 
 
 
