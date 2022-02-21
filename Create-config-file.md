@@ -19,7 +19,7 @@ cd config-generator
 ```
 java -jar target/config-generator-1.912.jar -url http://localhost:81/
 ``` 
-В данном примере мы указали что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
+В данном примере мы указали, что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
 После чего появятся две директории:
 1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
 2) _target/out/starter-app_ (или другим именем которое вы укажите), содержит файлы конфигурации вашего дэсктоп приложения.<br>
