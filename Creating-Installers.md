@@ -46,7 +46,7 @@ _postrm_ - выполняется сразу после удаления пак�
 
 3) _usr/games/bootstrap_
 
-Данная иерархия повторяет структуру пакета , в конечной директории храниться jar файл пускателя
+Данная иерархия повторяет структуру пакета, в конечной директории храниться jar файл пускателя, который вы должны заменить на свой из директории desktop-starter-launch-update-bootstrap/starter-core/target/starter-core-1.912.jar
 
 4) _usr/share/applications_ 
 
@@ -131,4 +131,8 @@ $jdk/bin/javapackager -deploy -native pkg -name Example \
 ```
 *java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager <br>
 Если ошибок небыло, то в директории deploy/bandle будет создан dmg файл<br>
-Продублировать загрузку как на линкус
+После чего необходимо поместить данный .dmg файл на сервер. Загрузка и установка пакета происходит при помощи команды
+```
+curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
+```
+_* Данный скрипт загружает наше приложение, вы можете адаптировать под себя изменив URI по которому доступен .dmg файл и его название_
