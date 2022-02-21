@@ -19,6 +19,8 @@ cd config-generator
 ```
 java -jar target/config-generator-1.912.jar -url http://localhost:81/
 ``` 
+Каждая версия приложения имеет свой конфиг, например starter-app/1.0/appConfig.json.<br>
+Когда пускатель запускается он берет последнюю версию конфига starter-app/appConfig.json на сервере.<br>
 В данном примере мы указали, что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
 После чего появятся две директории:
 1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
