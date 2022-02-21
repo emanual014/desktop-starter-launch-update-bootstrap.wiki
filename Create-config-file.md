@@ -39,8 +39,7 @@ java -jar target/config-generator-1.912.jar -url http://localhost:81/
 1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе **Creating Installers**<br>
 2)Starter-core. Для этого необходимо перейти в директорию starter-core и выполнить команду
 ```
-java -jar target/starter-core-1.912.jar -uriAppConfig http://localhost:81/starter-app
-```
+java -jar target/starter-core-1.912.jar
 _starter-app имя вашего приложения которое вы указали при генерации конфигов. По умолчанию установлено starter-app_
 <br>
 
