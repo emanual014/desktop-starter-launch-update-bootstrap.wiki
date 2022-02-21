@@ -19,9 +19,10 @@ cd config-generator
 ```
 java -jar target/config-generator-1.912.jar -url http://localhost:81/
 ``` 
+В данном примере мы указали, что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
 Каждая версия приложения имеет свой конфиг, например starter-app/1.0/appConfig.json.<br>
 Когда пускатель запускается он берет последнюю версию конфига starter-app/appConfig.json на сервере.<br>
-В данном примере мы указали, что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
+
 После чего появятся две директории:
 1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
 2) _target/out/starter-app_ (или другим именем которое вы укажите), содержит файлы конфигурации вашего дэсктоп приложения.<br>
@@ -43,7 +44,7 @@ java -jar target/starter-core-1.912.jar -uriAppConfig http://localhost:81/starte
 _starter-app имя вашего приложения которое вы указали при генерации конфигов. По умолчанию установлено starter-app_
 <br>
 
-Аргумент -uriAppConfig лучше не использовать в основном приложении, только для тестов. Для основного приложния необходимо изменить в модуле starter-core значение в классе by.gdev.model.StarterAppConfig#DEFAULT_CONFIG на ваш URI и скомпилировать этот модуль.
+Аргумент -uriAppConfig лучше не использовать в релизе, только для тестов. Для основного приложния необходимо изменить в модуле starter-core значение в классе by.gdev.model.StarterAppConfig#DEFAULT_CONFIG на ваш URI и скомпилировать этот модуль.
 
 
 
