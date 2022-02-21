@@ -24,7 +24,7 @@ java -jar target/config-generator-1.912.jar -url http://localhost:81/
 1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
 2) _target/out/starter-app_ (или другим именем которое вы укажите), содержит файлы конфигурации вашего дэсктоп приложения.<br>
 
-Для загрузки файлов конфигурации на сервер необходимо:
+Теперь нам необходимо загрузить файлы конфигурации на сервер, для этого необходимо:
 1) Скопировать директорию _starter-app_ на сервер с _target/out/starter-app_
 2) Скопировать директорию _jres_configuration_default_ в _starter-app_
 3) Скопировать директорию _jres_default_ в _starter-app_ c _starter-app/example-compiled-app/jres_default_
