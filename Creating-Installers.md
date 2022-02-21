@@ -14,7 +14,7 @@
 # LINUX
 Данная инструкция создавалась для ОС Ubuntu. Для создания deb пакета необходимо выполнить ряд действий. В данном примере не будут использоваться сторонние программы.<br>
 ### Подготовка
-Для начала необходимо загрузить и распаковать архив по [ссылке](http://https://github.com/gdevby/starter-app/raw/master/example-compiled-app/bootstrapinstaller.zip) с готовой структурой которую вы можете изменить по своему желанию <br>
+Для начала необходимо загрузить и распаковать архив по [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/bootstrapinstaller.zip) с готовой структурой которую вы можете изменить по своему желанию <br>
 
 **Описание иерархии приложения**<br>
 1) _bootstrapinstaller_
