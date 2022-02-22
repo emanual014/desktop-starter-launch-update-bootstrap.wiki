@@ -1,6 +1,9 @@
 На данной странице мы расскажем как создать установщик для вашего приложения под системы Linux, MacOS и Windows<br>
 _* в данных примерах для тестов используется URI http://localhost:81/. Для основного приложния необходимо изменить в модуле starter-core значение в классе by.gdev.model.StarterAppConfig#DEFAULT_CONFIG на ваш URI и скомпилировать этот модуль._
-Как установить старые версии вашего приложения.
+Как установить старые версии вашего приложения.<br>
+
+<p id="version">Для того чтобы создать установщик к другим версиям приложения необходимо передать в качестве аргумента -version 1.1</p>
+
 # WINDOWS
 
 ### Подготовка
@@ -137,3 +140,8 @@ $jdk/bin/javapackager -deploy -native pkg -name Example \
 curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
 ```
 _* Данный скрипт загружает наше приложение, вы можете адаптировать под себя изменив URI по которому доступен .dmg файл и его название_
+
+
+<br>
+<p><a href="#version">Наверх</a></p>
+
