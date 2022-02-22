@@ -16,20 +16,20 @@
   <li>Производит проверки (наличие свободного места, коректность temp директории, права доступа к рабочей директории, проблемы шрифтов отображения)</li>
   <li>Скачивает файлы (картинки, .jar, .zip, зависимости)</li>
   <li>Проверяет корректность файлов по хэшу (например java)</li>
-  <li>Если необходимо обновляет ваше приложение на выбор пользователя (появляется окно выбора). Добавить картинку с выбором</li>
+  <li>Если необходимо обновляет ваше приложение на выбор пользователя (появляется окно выбора). </li>
+<img align="middle" width="500" src="https://user-images.githubusercontent.com/48221408/155071002-1ffdd120-b8f0-4865-8401-75ccf3440cc2.jpg" alt="fork this repository" />
   <li>Запускает ваше приложение</li>
 </ol>
 
 Проверить работоспособность приложения можно загрузив готовые устоновщики для:<br>
-1)[Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
+1) [Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
 
-
-2)**Linux**<br>
+2) **Linux**<br>
 Установка выполняется через терминал, для этого откройте терминал и выполните следующую команду 
 ```
 wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_installer/installDebPackage.sh -O - | sh
 ```
-3)**MacOs**
+3) **MacOs**
 Установка выполняется через терминал и из браузера. Для запуска из браузера необходима подпись разработчика. В этом примере мы покажем как запустить через терминал. Откройте терминал и выполните команду
 ```
 curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
