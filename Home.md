@@ -38,6 +38,12 @@ wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_i
 curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
 ```
 
+Эти модули могут помочь вам в разработке дэсктоп приложение:
+1) Пути к джава, Определение ОС, директории пользователя, подробно [desktop-common-util]()
+2) Загружать легко многопоточно файлы и кэшировать конфиги на сторое дэсктоп приложения, подробно [http-download](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/http-download/README.md)
+3) Получить информацию по гпу, простои активность системы, подробно [desktop-common-util-additional]()
+
+
 Расписать коротко о модулях<br>
 
 Этот проект решает аналогичные проблемы как launch4j, но он решает по другому: 
