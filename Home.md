@@ -38,4 +38,10 @@ wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_i
 curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
 ```
 
-Расписать коротко о модулях
+Расписать коротко о модулях<br>
+
+Этот проект решает аналогичные проблемы как launch4j, но он решает по другому: 
+1) Не пакует jar в exe, а создает устанощик, который установить пускатель, который уже будет запускать ваш jar
+2) Есть функционал обновления, следовательно это подходит лучше для проектов с большой аудиторией
+3) Так же предостовляет готовый функционал для дэсктоп приложений(валидация)
+4) Решает некоторые баги с java 
