@@ -118,10 +118,11 @@ mkdir starter
 Далее необходимо поместить в директорию jar файл пускателя<br>
 По умолчанию в виде значка используется чашка кофе, для добавления своего значка необходимо создать файл с расширение .icns и выполнить следующие команды:
 ```
-  sips -z 100100 -p 150150 Example.png --out example-background.png
-  mkdir Example.iconset
-  sips -z 128128 example.png --out example.iconset / icon_128x128.png
-  iconutil --convert icns example.iconset 
+curl -O https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/icon.png
+sips -z 100 100 -p 150 150 icon.png --out icon-background.png
+mkdir Bootstrap.iconset
+sips -z 128 128 icon.png --out Bootstrap.iconset/icon_128x128.png
+iconutil --convert icns Bootstrap.iconset
 ```
 ### Создание
 Далее необходимо создать директорию пакета и при помощи javapackager создать установщик следующими командами:
@@ -129,10 +130,9 @@ mkdir starter
 mkdir -p package/macosx
 cp -v *.png *.icns package/macosx
 jdk=$(/usr/libexec/java_home)
-$jdk/bin/javapackager -deploy -native pkg -name Example \
-   -BappVersion=1.0.0 -Bicon=package/macosx/Example.icns \
-   -srcdir . -srcfiles starter-core-1.912.jar -appclass by.gdev.Main \
-   -outdir out -v
+$jdk/bin/javapackager -deploy -native dmg -name Bootstrap \
+   -srcdir . -srcfiles starter-core-1.0.jar -appclass by.gdev.Main \
+   -outdir deploy -outfile Bootstrap -v
 ```
 *java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager <br>
 Если ошибок небыло, то в директории deploy/bandle будет создан dmg файл<br>
