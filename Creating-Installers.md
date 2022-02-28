@@ -91,7 +91,7 @@ sudo apt install -y openjdk-8-jre
 sudo apt --fix-broken install
 # загрузка скрипта, после команды wget необходимо указать URI где храниться deb пакет
 wget https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/bootstrapinstaller.deb
-# установка прав чтения
+# установка прав на выполнение
 sudo chmod +x bootstrapinstaller.deb
 # запуск установки пакета
 sudo dpkg -i bootstrapinstaller.deb
