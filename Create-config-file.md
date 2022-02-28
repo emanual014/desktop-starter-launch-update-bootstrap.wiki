@@ -37,7 +37,7 @@ java -jar target/config-generator-1.912.jar -url http://localhost:81/
 <br>
 
 Приступить к загрузке и запуску нашего тестового дэсктоп приложения можно двумя способами:<br>
-1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе **Creating Installers**<br>
+1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе [**Creating Installers**](https://github.com/emanual014/desktop-starter-launch-update-bootstrap/wiki/Creating-Installers)<br>
 2)Starter-core. Для этого необходимо перейти в директорию starter-core и выполнить команду
 ```
 java -jar target/starter-core-1.912.jar -uriAppConfig http://locahost:81/starter-app/
