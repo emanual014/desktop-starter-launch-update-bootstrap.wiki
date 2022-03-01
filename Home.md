@@ -25,7 +25,7 @@
 <br>
 
 Проверить как работают установщики тестового дэсктоп приложения можно загрузив готовые для:<br>
-1) [Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/BootstrapInstaller.exe)
+1) [Windows установшик](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/os_installer/StarterInstaller.exe)
 
 2) **Linux**<br>
 Установка выполняется через терминал, для этого откройте терминал и выполните следующую команду 
