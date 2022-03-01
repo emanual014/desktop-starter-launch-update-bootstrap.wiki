@@ -21,10 +21,10 @@ _* в данных примерах для тестов используется
 # LINUX
 Данная инструкция создавалась для ОС Ubuntu. Для создания deb пакета необходимо выполнить ряд действий. В данном примере не будут использоваться сторонние программы.<br>
 ### Подготовка
-Для начала необходимо загрузить и распаковать архив по [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/bootstrapinstaller.zip) с готовой структурой которую вы можете изменить по своим нуждам. Так же необходимо заменить в релизе starter-core.jar, для тестов можем использовать текущее<br>
+Для начала необходимо загрузить и распаковать архив по [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/starter.zip) с готовой структурой которую вы можете изменить по своим нуждам. Так же необходимо заменить в релизе starter-core.jar, для тестов можем использовать текущее<br>
 
 **Описание иерархии приложения**<br>
-1) _bootstrapinstaller_
+1) _starter_
 
 Данная директория описывает логику пакета.  
 
@@ -49,7 +49,7 @@ _postinst_ - выполняется сразу после установки п�
 _prerm_ - выполняется непосредственно перед удалением пакета<br>
 _postrm_ - выполняется сразу после удаления пакета<br>
 
-3) _usr/games/bootstrap_
+3) _usr/games/starter_
 
 Данная иерархия повторяет структуру пакета, в конечной директории храниться jar файл пускателя.
 
@@ -71,9 +71,9 @@ _postrm_ - выполняется сразу после удаления пак�
 Содержит иконку ярлыка имя который указано в поле ярлыка _Icon_.
 
 ### Создание
-Теперь необходимо перейти в директорию в которой создан каталог _bootstrapinstaller_ и выполнить команду
+Теперь необходимо перейти в директорию в которой создан каталог _starter_ и выполнить команду
 ```
-dpkg-deb --build ./bootstrapinstaller
+dpkg-deb --build ./starter
 ```
 После выполнения данной команды появиться файл с таким же именем но с разширение .deb<br>
 Данный файл необходимо поместить на сервер.<br>
@@ -90,13 +90,13 @@ sudo apt install -y openjdk-8-jre
 # исправляет битые пакеты в случае возникновения проблем с установкой пакета
 sudo apt --fix-broken install
 # загрузка скрипта, после команды wget необходимо указать URI где храниться deb пакет
-wget https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/bootstrapinstaller.deb
+wget https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/starter.deb
 # установка прав на выполнение
-sudo chmod +x bootstrapinstaller.deb
+sudo chmod +x starter.deb
 # запуск установки пакета
-sudo dpkg -i bootstrapinstaller.deb
+sudo dpkg -i starter.deb
 # удаление пакета после его установки
-sudo rm bootstrapinstaller.deb
+sudo rm starter.deb
 ```  
 После чего так же поместить данный скрипт на сервер<br> 
 
