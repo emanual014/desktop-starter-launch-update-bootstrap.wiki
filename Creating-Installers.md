@@ -121,9 +121,9 @@ mkdir starter
 # curl -O указывам путь по которому доступна иконка
 curl -O https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/icon.png
 sips -z 100 100 -p 150 150 icon.png --out icon-background.png
-mkdir Bootstrap.iconset
-sips -z 128 128 icon.png --out Bootstrap.iconset/icon_128x128.png
-iconutil --convert icns Bootstrap.iconset
+mkdir starter.iconset
+sips -z 128 128 icon.png --out starter.iconset/icon_128x128.png
+iconutil --convert icns starter.iconset
 ```
 ### Создание
 Далее необходимо создать директорию пакета и при помощи javapackager создать установщик следующими командами:
@@ -131,15 +131,15 @@ iconutil --convert icns Bootstrap.iconset
 mkdir -p package/macosx
 cp -v *.png *.icns package/macosx
 jdk=$(/usr/libexec/java_home)
-$jdk/bin/javapackager -deploy -native dmg -name Bootstrap \
+$jdk/bin/javapackager -deploy -native dmg -name starter \
    -srcdir . -srcfiles starter-core-1.0.jar -appclass by.gdev.Main \
-   -outdir deploy -outfile Bootstrap -v
+   -outdir deploy -outfile starter -v
 ```
 *java_home должна указывать на директорию jdk, по этому пути в директории bin должен присутствовать файл javapackager <br>
 Если ошибок небыло, то в директории deploy/bandle будет создан dmg файл<br>
 После чего необходимо поместить данный .dmg файл на сервер. Загрузка и установка пакета происходит при помощи команды
 ```
-curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/Bootstrap-1.0.dmg && chmod +x ./Bootstrap-1.0.dmg && open -W ./Bootstrap-1.0.dmg 
+curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/starter-1.0.dmg && chmod +x ./starter-1.0.dmg && open -W ./starter-1.0.dmg 
 ```
 _* Данный скрипт загружает наше приложение, вы можете адаптировать под себя изменив URI по которому доступен .dmg файл и его название_
 <br>
