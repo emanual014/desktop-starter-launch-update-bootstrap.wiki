@@ -43,9 +43,6 @@ curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/e
 2) Многопоточно загружать файлы и кэшировать конфиги на старое дэсктоп приложение подробно [http-download](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/http-download/README.md)
 3) Получить информацию по гпу, простои и активность системы, подробно [desktop-common-util-additional]()
 
-
-Расписать коротко о модулях<br>
-
 Этот проект решает аналогичные проблемы как launch4j, но он решает по другому: 
 1) Не пакует jar в exe. Создается устанощик, который загрузит пускатель и запустит ваш jar файл
 2) Есть функционал обновления, следовательно это подходит лучше для проектов с большой аудиторией
