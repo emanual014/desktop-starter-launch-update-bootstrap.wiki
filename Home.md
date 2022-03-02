@@ -32,7 +32,7 @@
 ```
 wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_installer/installDebPackage.sh -O - | sh
 ```
-3) **MacOs**
+3) **MacOs**<br>
 Установка выполняется через терминал и из браузера. Для запуска из браузера необходима подпись разработчика. В этом примере мы покажем как запустить через терминал. Откройте терминал и выполните команду
 ```
 curl --remote-name https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/starter-1.0.dmg && chmod +x ./starter-1.0.dmg && open -W ./starter-1.0.dmg 
