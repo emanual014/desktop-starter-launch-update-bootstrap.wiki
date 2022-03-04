@@ -30,7 +30,7 @@
 2) **Linux**<br>
 Установка выполняется через терминал, для этого откройте терминал и выполните следующую команду 
 ```
-wget https://github.com/gdevby/starter-app/blob/master/example-compiled-app/os_installer/installDebPackage.sh -O - | sh
+wget https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/os_installer/installDebPackage.sh -O - | sh
 ```
 3) **MacOs**<br>
 Установка выполняется через терминал и из браузера. Для запуска из браузера необходима подпись разработчика. В этом примере мы покажем как запустить через терминал. Откройте терминал и выполните команду
