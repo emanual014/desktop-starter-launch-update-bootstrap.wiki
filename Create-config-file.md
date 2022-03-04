@@ -25,7 +25,7 @@ java -jar target/config-generator-1.0.jar -url http://localhost:81/
 Когда пускатель запускается он берет последнюю версию конфига starter-app/appConfig.json на сервере.<br>
 
 После чего появятся две директории:
-1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенирированных jre. <br>
+1) _jres_configuration_default_ в корне проекта _config-generator_, которая хранит конфиги сгенерированных jre. <br>
 2) _target/out/starter-app_ (или другим именем которое вы укажите), содержит файлы конфигурации вашего дэсктоп приложения.<br>
 
 Теперь нам необходимо загрузить файлы конфигурации на сервер, для этого необходимо:
