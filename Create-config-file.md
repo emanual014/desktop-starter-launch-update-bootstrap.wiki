@@ -18,7 +18,7 @@ cd config-generator
 Данный модуль поддерживает ряд аргументов с помощью которых можно настроить приложения под себя, с полным списком аргументов можно ознакомиться [README.md](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/config-generator/README.md) и [README_RU](https://github.com/gdevby/desktop-starter-launch-update-bootstrap/blob/master/config-generator/README_RU.md).
 После чего запустим исполняемый jar файл при помощи команды
 ```
-java -jar target/config-generator-1.912.jar -url http://localhost:81/
+java -jar target/config-generator-1.0.jar -url http://localhost:81/
 ``` 
 В данном примере мы указали, что наши конфиги будут доступны по адресу _http://localhost:81/_. <br>
 Каждая версия приложения имеет свой конфиг, например starter-app/1.0/appConfig.json.<br>
@@ -40,7 +40,7 @@ java -jar target/config-generator-1.912.jar -url http://localhost:81/
 1)Установщик. Узнать как создать установщик под вашу ОС можно в разделе [**Creating Installers**](https://github.com/emanual014/desktop-starter-launch-update-bootstrap/wiki/Creating-Installers)<br>
 2)Starter-core. Для этого необходимо перейти в директорию starter-core и выполнить команду
 ```
-java -jar target/starter-core-1.912.jar -uriAppConfig http://locahost:81/starter-app/
+java -jar target/starter-core-1.0.jar -uriAppConfig http://locahost:81/starter-app/
 ```
 _starter-app имя вашего приложения которое вы указали при генерации конфигов. По умолчанию установлено starter-app_
 <br>
