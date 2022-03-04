@@ -14,6 +14,7 @@ _* в данных примерах для тестов используется
 Дополнительно необходимо скачать 2 плагина [Inect](https://nsis.sourceforge.io/Inetc_plug-in) и [Nsis7z](https://nsis.sourceforge.io/Nsis7z_plug-in).<br> 
 После чего нажать правой кнопкой мыши по архиву->Извлечь все..._>Выбрать директорию где установлен NSIS<br>
 Загружаем готовый архив который содержит скрипт и иконку по [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/example.zip) и разархивируем его.<br>
+Так же необходимо паместить на сервер jar файл пускателя _starter-core-1.0.jar_ из директории _starter-core/target/_<br>
 По умолчанию оно берет _http://localhost:81/starter-core-1.0.jar_ файл отсюда, в вашем основном приложении вы в будущем должны настроить блок .OnInit под свое приложение.
 
 ### Создание
