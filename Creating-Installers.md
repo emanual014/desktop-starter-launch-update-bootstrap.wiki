@@ -119,7 +119,7 @@ mkdir starter
 Далее необходимо поместить в директорию jar файл пускателя<br>
 По умолчанию в виде значка используется чашка кофе, для добавления своего значка необходимо создать файл с расширение .icns и выполнить следующие команды:
 ```
-# curl -O указывам путь по которому доступна иконка
+# curl -O указываем путь по которому доступна иконка
 curl -O https://raw.githubusercontent.com/gdevby/starter-app/master/example-compiled-app/icon.png
 sips -z 100 100 -p 150 150 icon.png --out icon-background.png
 mkdir starter.iconset
