@@ -10,7 +10,7 @@ _* в данных примерах для тестов используется
 ### Подготовка
 
 Для создания установщика под систему Windows мы будем использовать программу Nsis, которую можно загрузить по ссылке
-[установить Nsis](https://nsis.sourceforge.io/Download).<br>
+[установить NSIS](https://nsis.sourceforge.io/Download).<br>
 Дополнительно необходимо скачать 2 плагина [Inect](https://nsis.sourceforge.io/Inetc_plug-in) и [Nsis7z](https://nsis.sourceforge.io/Nsis7z_plug-in).<br> 
 После чего нажать правой кнопкой мыши по архиву->Извлечь все..._>Выбрать директорию где установлен NSIS<br>
 Загружаем готовый архив который содержит скрипт и иконку по [ссылке](https://github.com/gdevby/starter-app/raw/master/example-compiled-app/example.zip) и разархивируем его.<br>
